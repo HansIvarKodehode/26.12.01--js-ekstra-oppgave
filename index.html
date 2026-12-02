@@ -5,21 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h2>Velkommen</h2>
-    <div class="flexRow"></div>
-    <div class="flexCol">
-      <h3>Which type</h3>
-      <input type="text" name="Which Type" id="whichType" />
-    </div>
-    <div class="flexCol">
-      <h3>how many</h3>
-      <input type="number" name="How Many" id="howMany" />
-    </div>
-    <br />
-    <button id="orderButton">Order</button>
+    <main class="flexCol center">
+      <h2>Welcome to Pizza Site</h2>
+      <p id="available"></p>
+      <section class="flexRow">
+        <div class="flexCol">
+          <h3>Which type</h3>
+          <input type="text" name="Which Type" id="whichType" />
+        </div>
+        <div class="flexCol">
+          <h3>How many</h3>
+          <input type="number" name="How Many" id="howMany" />
+        </div>
+      </section>
+      <br />
+      <button id="orderButton">Order</button>
 
-    <p id="receipt"></p>
+      <p id="receipt"></p>
+    </main>
   </body>
 </html>
