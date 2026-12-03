@@ -1,3 +1,8 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
 .flexRow {
   display: flex;
   flex-direction: row;
@@ -12,4 +17,33 @@
 }
 .split {
   gap: 5%;
+}
+.oneFifth {
+  width: 20%;
+}
+.threeFifths {
+  max-width: 60%;
+}
+.red {
+  background-color: red;
+}
+.green {
+  background-color: green;
+}
+.offWhite {
+  background-color: whitesmoke;
+}
+
+main {
+  min-height: 100vh;
+}
+/* section {
+} */
+h2,
+p {
+  margin: 15px 0;
+  padding: 0;
+}
+button {
+  padding: 4px 10px;
 }

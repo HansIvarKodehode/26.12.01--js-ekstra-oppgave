@@ -3,10 +3,14 @@ const howMany = document.getElementById("howMany");
 const whichType = document.getElementById("whichType");
 const order = document.getElementById("orderButton");
 const available = document.getElementById("available");
+const test = document.getElementById("testButton");
+const clear = document.getElementById("clearButton");
 let customerNumber = 1;
 
 window.addEventListener("load", () => whatDoWeHave());
-order.addEventListener("click", () => ordered());
+order.addEventListener("click", () => ordered(whichType, howMany));
+test.addEventListener("click", () => testFunction());
+clear.addEventListener("click", () => clearReceipts());
 let error = false;
 
 let pizzas = [
@@ -86,8 +90,24 @@ function printReceipt(type, price, amount) {
   receipt.innerText += str;
 }
 
-function ordered() {
+function ordered(whichType, howMany) {
   let type = whichType.value;
   let amount = howMany.value;
   orderPizza(type, amount);
+}
+
+// clear button function
+function clearReceipts() {
+  receipt.innerText = "";
+  customerNumber = 1;
+}
+
+// test button function
+function testFunction() {
+  ordered("hawaiian", "1");
+  ordered("kebab", "2");
+  ordered("", "");
+  ordered("egg salad", "5");
+  ordered("meat lover", "-1");
+  ordered("pompel", "pilt");
 }

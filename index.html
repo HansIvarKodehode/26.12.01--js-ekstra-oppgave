@@ -8,23 +8,35 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <main class="flexCol center">
-      <h2>Welcome to Pizza Site</h2>
-      <p id="available"></p>
-      <section class="flexRow split">
-        <div class="flexCol">
-          <h3>Which type</h3>
-          <input type="text" name="Which Type" id="whichType" />
-        </div>
-        <div class="flexCol">
-          <h3>How many</h3>
-          <input type="number" name="How Many" id="howMany" />
-        </div>
-      </section>
-      <br />
-      <button id="orderButton">Order</button>
+    <main class="flexRow">
+      <div class="oneFifth green"></div>
+      <!--  -->
 
-      <p id="receipt"></p>
+      <section class="threeFifths flexCol center offWhite">
+        <h2>Welcome to Pizza Site</h2>
+        <p id="available"></p>
+        <section class="flexRow split">
+          <div class="flexCol">
+            <h3>Which type</h3>
+            <input type="text" name="Which Type" id="whichType" />
+          </div>
+          <div class="flexCol">
+            <h3>How many</h3>
+            <input type="number" name="How Many" id="howMany" />
+          </div>
+        </section>
+        <br />
+
+        <div class="flexRow split">
+          <button id="orderButton">Order</button>
+          <button id="clearButton">Clear</button>
+          <button id="testButton">Test</button>
+        </div>
+        <p id="receipt"></p>
+      </section>
+
+      <!--  -->
+      <div class="oneFifth red"></div>
     </main>
   </body>
 </html>
