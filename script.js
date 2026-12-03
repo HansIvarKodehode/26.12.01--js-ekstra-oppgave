@@ -8,7 +8,7 @@ const clear = document.getElementById("clearButton");
 let customerNumber = 1;
 
 window.addEventListener("load", () => whatDoWeHave());
-order.addEventListener("click", () => ordered(whichType, howMany));
+order.addEventListener("click", () => ordered(whichType.value, howMany.value));
 test.addEventListener("click", () => testFunction());
 clear.addEventListener("click", () => clearReceipts());
 let error = false;
@@ -75,11 +75,11 @@ function printReceipt(type, price, amount) {
     isThereAnS = "s";
   }
 
-  let str = `Customer ${customerNumber} have ordered ${amount} ${type}${isThereAnS}, with a total price of: ${price},- \r\n`;
+  let str = `Order #${customerNumber}: ${amount} ${type}${isThereAnS}, totaling: ${price},- \r\n`;
 
   if (error) {
     error = false;
-    str = `Smething has gone terribly wrong with customer #${customerNumber}'s order \r\n \r\n`;
+    str = `Smething has gone terribly wrong with order #${customerNumber} \r\n`;
     str += `-Potential reasons for error:  \r\n`;
     str += `--The total price is:          ${price}  \r\n`;
     str += `--The total amount ordered is: ${amount} \r\n`;
@@ -91,8 +91,8 @@ function printReceipt(type, price, amount) {
 }
 
 function ordered(whichType, howMany) {
-  let type = whichType.value;
-  let amount = howMany.value;
+  let type = whichType;
+  let amount = howMany;
   orderPizza(type, amount);
 }
 
