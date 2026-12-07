@@ -19,7 +19,7 @@
   gap: 5%;
 }
 .oneFifth {
-  width: 20%;
+  min-width: 20%;
 }
 .threeFifths {
   max-width: 60%;
@@ -40,6 +40,7 @@ input {
 main {
   min-height: 100vh;
   width: 100%;
+  /* min-width: 100vw; */
 }
 /* section {
 } */
