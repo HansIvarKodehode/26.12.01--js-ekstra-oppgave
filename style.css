@@ -19,10 +19,10 @@
   gap: 5%;
 }
 .oneFifth {
-  min-width: 20%;
+  min-width: 20vw;
 }
 .threeFifths {
-  max-width: 60%;
+  max-width: 60vw;
   padding: 5px 6px;
 }
 input {
@@ -39,8 +39,9 @@ input {
 }
 main {
   min-height: 100vh;
-  width: 100%;
+  /* width: 100%; */
   /* min-width: 100vw; */
+  /* border: 5px black solid; */
 }
 /* section {
 } */
